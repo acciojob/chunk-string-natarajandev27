@@ -2,14 +2,17 @@ function stringChop(str, size) {
   // your code here
   let result = [];
 
-  for(let i=0; i<=str.length-1; i += size) {
+  if(str !== null) {
+    for(let i=0; i<=str.length-1; i += size) {
     let stringAdd = '';
     for(let j=i; j<i+size && j<=str.length-1; j++) {
         stringAdd += str[j];
     }
     result.push(stringAdd)
   }
-  return result; 
+  }
+  
+  return result;
 }
 
 // Do not change the code below
